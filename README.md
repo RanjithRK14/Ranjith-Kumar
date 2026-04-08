@@ -1,70 +1,96 @@
-# 👋 Hey there! I'm Ranjith Kumar T
+# Hi, I'm Ranjith Kumar 👋
 
-🚀 **Passionate Java Developer | Spring Boot Enthusiast | Backend & Cloud Explorer**
-
-💡 Turning ideas into scalable, secure, and real-time backend applications.
-
----
-
-### 🧩 About Me  
-- 🎓 MCA Graduate from **Guru Nanak College, Chennai (2025)**  
-- 💻 Specialized in **Java**, **Spring Boot**, **Microservices**, and **REST APIs**  
-- ⚙️ Experienced with **PostgreSQL**, **MySQL**, **Redis**, and **Docker**  
-- ☁️ Exploring **AWS Cloud** and **modern DevOps practices**  
-- 🌱 Currently learning **Microservice Architecture** & **Advanced Spring Security**  
-- 🎯 Goal: To build backend systems that are **reliable**, **scalable**, and **maintainable**
-
----
-
-### 🛠️ Tech Stack  
-
-**Languages & Frameworks:**  
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring%20Security-%236DB33F.svg?style=for-the-badge&logo=springsecurity&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-%235B5B5B.svg?style=for-the-badge&logo=hibernate&logoColor=white)
-
-**Database & Tools:**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23336791.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-%234479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-%23DC382D.svg?style=for-the-badge&logo=redis&logoColor=white)
-
-**DevOps & Cloud:**  
-![Docker](https://img.shields.io/badge/Docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-%23C71A36.svg?style=for-the-badge&logo=apachemaven&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-### 🚀 Featured Projects  
-
-#### 🧭 [Uber Clone Application](https://github.com/RanjithRK14)
-- Built a real-time ride management platform with **Spring Boot**, **WebSockets**, and **Redis**  
-- Integrated **JWT authentication**, **role-based access**, and **payment services**  
-- Optimized backend with caching and automated maintenance using **Quartz Scheduler**
-
-#### 🛒 [E-commerce Backend](https://github.com/RanjithRK14)
-- Developed a complete product management system with **Spring Data JPA** and **PostgreSQL**  
-- Implemented scalable CRUD APIs and optimized database performance with **HikariCP**
-
----
-
-### 📊 GitHub Stats  
-
+<!-- Typing Animation -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RanjithRK14&show_icons=true&theme=tokyonight" height="160px"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RanjithRK14&layout=compact&theme=tokyonight" height="160px"/>
+  <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=4000&color=00F7FF&center=true&vCenter=true&width=500&lines=Java+Backend+Developer;Spring+Boot+%7C+Microservices;Building+Scalable+Systems" />
 </p>
 
 ---
 
-### 🌐 Connect With Me  
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ranjithkumar14)
-[![GitHub](https://img.shields.io/badge/GitHub-%2312100E.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RanjithRK14)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ranjithkumar140503@gmail.com)
+## 👨‍💻 About Me
+- 🎓 MCA Graduate with strong foundation in Java and Data Structures  
+- 💻 Backend-focused developer passionate about scalable systems  
+- 🔧 Experienced in Spring Boot, Microservices, and REST APIs  
+- 🚀 Currently learning System Design and improving DSA  
 
 ---
 
-⭐ **“Code. Learn. Improve. Repeat.”**
+## 🛠️ Tech Stack
+
+### 💻 Backend
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+
+### 🌐 Frontend
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+
+### 🗄️ Database
+![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+
+### ⚙️ Tools & DevOps
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+---
+
+## 🚀 Featured Projects
+
+### 🔹 NovaPay – Digital Payment Platform
+- Built microservices-based payment system using Spring Boot  
+- Implemented API Gateway, JWT authentication, and service discovery  
+- Designed scalable services for wallet, transactions, and rewards  
+
+🔗 Live: https://novapay-app.netlify.app  
+🔗 GitHub: https://github.com/RanjithRK14/novapay-sb  
+
+---
+
+### 🔹 ShopVerse – E-Commerce Platform
+- Developed RESTful APIs for product and user management  
+- Implemented CRUD operations with MySQL  
+- Designed modular backend architecture  
+
+🔗 Live: https://shopverse-app.netlify.app  
+🔗 GitHub: https://github.com/RanjithRK14/ShopVerse  
+
+---
+
+### 🔹 AI Email Generator
+- Built AI-powered email generation system using Spring Boot  
+- Integrated Gemini API for dynamic content generation  
+- Designed prompt-based REST APIs  
+
+🔗 Live: https://ai-emailgen.netlify.app  
+🔗 GitHub: https://github.com/RanjithRK14/AI-Email-Generator  
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=RanjithRK14&show_icons=true&theme=tokyonight" height="150"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RanjithRK14&theme=tokyonight" height="150"/>
+</p>
+
+---
+
+## 📈 Activity Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RanjithRK14&theme=tokyo-night"/>
+</p>
+
+---
+
+## 📫 Connect With Me
+- 📧 ranjithkumar140503@gmail.com  
+- 🔗 LinkedIn: https://linkedin.com/in/ranjithkumar14  
+
+---
+
+⭐ *“Building scalable systems and continuously learning.”*
