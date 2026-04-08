@@ -70,23 +70,6 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RanjithRK14&show_icons=true&theme=tokyonight" height="150"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RanjithRK14&theme=tokyonight" height="150"/>
-</p>
-
----
-
-## 📈 Activity Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RanjithRK14&theme=tokyo-night"/>
-</p>
-
----
-
 ## 📫 Connect With Me
 - 📧 ranjithkumar140503@gmail.com  
 - 🔗 LinkedIn: https://linkedin.com/in/ranjithkumar14  
